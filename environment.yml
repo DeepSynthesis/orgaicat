@@ -1,0 +1,20 @@
+name: orgaicat
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+    - numpy==2.3.2
+    - pandas==2.3.1
+    - scikit-learn==1.6.1
+    - joblib==1.5.1
+    - openpyxl==3.1.5
+    - matplotlib==3.10.5
+    - seaborn==0.13.2
+    - xgboost==3.0.3
+    - lightgbm==4.6.0
+    - scikit-optimize==0.10.2
+    - rdkit==2025.3.6
+    - drfp==0.3.7
